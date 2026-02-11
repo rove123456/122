@@ -4,11 +4,11 @@
   "description": "Node.js 演示仓库",
   "main": "main.js",
   "scripts": {
-    "start": "node main.js",       // 核心执行脚本（npm run start）
-    "dev": "node --inspect main.js" // 开发调试脚本（可选）
+    "start": "node main.js",
+    "dev": "node --inspect main.js"
   },
   "dependencies": {
-    "axios": "^1.6.8"              // 示例依赖（HTTP 请求库）
+    "axios": "^1.6.8"
   },
   "engines": {
     "node": ">=14.0.0",
